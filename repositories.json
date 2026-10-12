@@ -569,5 +569,11 @@
     "JobCompass": "Verified Git bundle and exact tracked working files preserved in recovery/JobCompass",
     "vulntest": "Verified Git bundle and modified working JSON preserved in recovery/vulntest",
     "OneDrive": "Incomplete; filesystem timed out"
+  },
+  "account_preferences": {
+    "codex": "Saved; synced across desktop/web according to settings UI",
+    "chatgpt": "Saved; prior instructions preserved",
+    "execution_selector": "Not migrated",
+    "existing_scheduled_tasks": "Not migrated"
   }
 }
