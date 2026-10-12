@@ -1,0 +1,573 @@
+{
+  "audit_date": "2026-10-12",
+  "account": "mehdighz1982",
+  "scope": "17 repositories before creation of development-management; 18 afterward",
+  "cloud": {
+    "name": "primarytraining",
+    "state": "unpublished",
+    "repositories_in_draft": 17,
+    "continue_setup_error": "Couldn’t start editing environment",
+    "live_filesystem_verified": false
+  },
+  "repositories": [
+    {
+      "name": "primarytraining",
+      "url": "https://github.com/mehdighz1982/primarytraining",
+      "owner": "mehdighz1982",
+      "purpose": "Git learning exercises",
+      "stage": "Training; two text/config files",
+      "origin": "It would be my primary repository to learn git",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "master",
+      "branches": [
+        {
+          "name": "master",
+          "sha": "122935681b29e03bd68301b7e7e1513b3976041c",
+          "protected": false
+        }
+      ],
+      "contributors": "Mehdi; five commits",
+      "attribution_note": "No agent attribution",
+      "commits_reviewed": 5,
+      "history_complete": true,
+      "last_commit": "2020-08-22T13:45:50Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "Jenkins-Training",
+      "url": "https://github.com/mehdighz1982/Jenkins-Training",
+      "owner": "mehdighz1982",
+      "purpose": "Jenkins CI practice with a Java/Vaadin address book",
+      "stage": "Legacy Java training application",
+      "origin": "This is to test codes against Jenkins",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "master",
+      "branches": [
+        {
+          "name": "master",
+          "sha": "74f295333e3a449366ac99157a94128a339c8200",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982/Mehdi; 26 commits",
+      "attribution_note": "No agent attribution",
+      "commits_reviewed": 26,
+      "history_complete": true,
+      "last_commit": "2020-09-03T17:05:03Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "addressbook",
+      "url": "https://github.com/mehdighz1982/addressbook",
+      "owner": "mehdighz1982",
+      "purpose": "Java/Vaadin address-book example",
+      "stage": "Upstream fork; four legacy branches",
+      "origin": "devopstrainers1/addressbook",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "master",
+      "branches": [
+        {
+          "name": "7.7",
+          "sha": "746759774adf29221b82e15ac3ddd85f572da8c7",
+          "protected": false
+        },
+        {
+          "name": "java6",
+          "sha": "31110cc7b50e7965ee33dbb5142b853eb6a1d784",
+          "protected": false
+        },
+        {
+          "name": "master",
+          "sha": "45a4e66ce134c7d441ac30459e336df2d202478b",
+          "protected": false
+        },
+        {
+          "name": "v7",
+          "sha": "6ff52c2035098b76b139719ab383befb2bafb6b1",
+          "protected": false
+        }
+      ],
+      "contributors": "Upstream devopstrainers1/addressbook and original Vaadin contributors",
+      "attribution_note": "Inherited history; not proof of your own development",
+      "commits_reviewed": 100,
+      "history_complete": false,
+      "last_commit": "2020-08-29T14:46:06Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+    },
+    {
+      "name": "NucampFolder",
+      "url": "https://github.com/mehdighz1982/NucampFolder",
+      "owner": "mehdighz1982",
+      "purpose": "Nucamp course placeholder",
+      "stage": "README only on GitHub",
+      "origin": null,
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "bb2663272c2ec1bcd455e38b61d3f79405d085bd",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982; one commit",
+      "attribution_note": "Local course checkout exists separately without a remote",
+      "commits_reviewed": 1,
+      "history_complete": true,
+      "last_commit": "2021-10-21T04:15:37Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "vulntest",
+      "url": "https://github.com/mehdighz1982/vulntest",
+      "owner": "mehdighz1982",
+      "purpose": "IOC collection/database experiment, inferred from local tracked database",
+      "stage": "Empty on GitHub; local committed and modified database exists",
+      "origin": null,
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [],
+      "contributors": "mehdighz1982 locally",
+      "attribution_note": "No agent attribution",
+      "commits_reviewed": 0,
+      "history_complete": false,
+      "last_commit": null,
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Preserve local history and modified database"
+    },
+    {
+      "name": "desktop-tutorial",
+      "url": "https://github.com/mehdighz1982/desktop-tutorial",
+      "owner": "mehdighz1982",
+      "purpose": "GitHub Desktop tutorial",
+      "stage": "README only",
+      "origin": "GitHub Desktop tutorial repository",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "0cb00002ac9d06d1af8e04749402b3bc73189d7c",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982; one commit",
+      "attribution_note": "Local OneDrive checkout could not be fully inspected",
+      "commits_reviewed": 1,
+      "history_complete": true,
+      "last_commit": "2025-06-27T21:44:24Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "Career-Compass",
+      "url": "https://github.com/mehdighz1982/Career-Compass",
+      "owner": "mehdighz1982",
+      "purpose": "Career project linked to Replit",
+      "stage": "Empty GitHub repository",
+      "origin": "Repository for https://replit.com/@mehdighz1982/Career-Compass",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [],
+      "contributors": "Owner mehdighz1982; Replit origin URL",
+      "attribution_note": "Current Replit app ID matches QXSecure-Compass historical project IDs. Empty GitHub placeholder, not evidence of separate application.",
+      "commits_reviewed": 0,
+      "history_complete": false,
+      "last_commit": null,
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Recover/export Replit code before consolidation"
+    },
+    {
+      "name": "QXSecure-Compass",
+      "url": "https://github.com/mehdighz1982/QXSecure-Compass",
+      "owner": "mehdighz1982",
+      "purpose": "JobScout: job discovery, resume parsing/scoring/enhancement, portal scraping, alerts, browser extension",
+      "stage": "Substantial prototype; authentication/database and production readiness unverified",
+      "origin": "https://github.com/mehdighz1982/QXSecure-Compass",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "799a14a4758adcab3ad5d623cc78a73049367486",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982, Replit Agent, agent; explicit Replit trailers on 26 of 52 commits",
+      "attribution_note": "Replit origin strongly evidenced; author name alone understates agent work",
+      "commits_reviewed": 52,
+      "history_complete": true,
+      "last_commit": "2026-05-29T03:49:57Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Document project, recover dev auth/database configuration, repair known typecheck defect"
+    },
+    {
+      "name": "CarrierCompass",
+      "url": "https://github.com/mehdighz1982/CarrierCompass",
+      "owner": "mehdighz1982",
+      "purpose": "Separate Replit-linked career project, purpose inferred from name",
+      "stage": "Empty GitHub repository",
+      "origin": "Repository for https://replit.com/@mehdighz1982/CarrierCompass",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [],
+      "contributors": "Owner mehdighz1982; Replit origin URL",
+      "attribution_note": "No commits; cannot establish whether it duplicates Career-Compass",
+      "commits_reviewed": 0,
+      "history_complete": false,
+      "last_commit": null,
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Recover/export Replit code before consolidation"
+    },
+    {
+      "name": "watermarks-remover",
+      "url": "https://github.com/mehdighz1982/watermarks-remover",
+      "owner": "mehdighz1982",
+      "purpose": "AI provenance/metadata inspection and cleanup toolkit",
+      "stage": "Upstream fork, Python/service/skills/tests",
+      "origin": "guillaumemeyer/watermarks-remover",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "d5563d2e129166cae737cc6ac604e75f5631c368",
+          "protected": false
+        }
+      ],
+      "contributors": "guillaumemeyer/watermarks-remover and upstream contributors",
+      "attribution_note": "Upstream CODEOWNERS names @guillaumemeyer; inherited agent assistance is not yours",
+      "commits_reviewed": 100,
+      "history_complete": false,
+      "last_commit": "2026-08-19T23:21:55Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+    },
+    {
+      "name": "agentgateway",
+      "url": "https://github.com/mehdighz1982/agentgateway",
+      "owner": "mehdighz1982",
+      "purpose": "Rust AI/MCP/A2A proxy with policy, security, routing, UI and Kubernetes tooling",
+      "stage": "Large upstream fork",
+      "origin": "agentgateway/agentgateway",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "5fb188b669df04ded08ee4e8cbb6b2bf9d2f5c20",
+          "protected": false
+        }
+      ],
+      "contributors": "agentgateway/agentgateway upstream maintainers and contributors",
+      "attribution_note": "CODEOWNERS references @agentgateway/maintainers; not a personal project assignment",
+      "commits_reviewed": 100,
+      "history_complete": false,
+      "last_commit": "2026-08-27T22:43:48Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+    },
+    {
+      "name": "SEC545",
+      "url": "https://github.com/mehdighz1982/SEC545",
+      "owner": "mehdighz1982",
+      "purpose": "SEC545 course configs/settings/materials",
+      "stage": "README and gitignore",
+      "origin": "SEC 545 Configs, Settings, Instructions, Materials",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "d48084d2b4204b1051da19fa75a3571080963768",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982; one commit",
+      "attribution_note": "Documentation/training",
+      "commits_reviewed": 1,
+      "history_complete": true,
+      "last_commit": "2026-09-04T16:55:10Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "be-terse",
+      "url": "https://github.com/mehdighz1982/be-terse",
+      "owner": "mehdighz1982",
+      "purpose": "Claude plugin/hook for concise responses",
+      "stage": "Upstream fork",
+      "origin": "bigskysoftware/be-terse",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "master",
+      "branches": [
+        {
+          "name": "master",
+          "sha": "43373da138b5daf22dd0130d3ee722e299d651aa",
+          "protected": false
+        }
+      ],
+      "contributors": "bigskysoftware/be-terse; Carson Gross",
+      "attribution_note": "Claude integration does not prove Claude authored your copy",
+      "commits_reviewed": 1,
+      "history_complete": true,
+      "last_commit": "2026-08-19T03:58:01Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+    },
+    {
+      "name": "persian-writing",
+      "url": "https://github.com/mehdighz1982/persian-writing",
+      "owner": "mehdighz1982",
+      "purpose": "Persian/Farsi writing and RTL document skill",
+      "stage": "Upstream fork; skill/docs/scripts/assets",
+      "origin": "ali2000hos/persian-writing",
+      "visibility": "public",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "118c2167f30cafe18df13c0ba85f98f50dad1894",
+          "protected": false
+        }
+      ],
+      "contributors": "ali2000hos/persian-writing",
+      "attribution_note": "Read root AGENTS.md and SKILL.md; upstream authorship",
+      "commits_reviewed": 8,
+      "history_complete": true,
+      "last_commit": "2026-09-09T12:28:02Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+    },
+    {
+      "name": "qxsecure-ai-access",
+      "url": "https://github.com/mehdighz1982/qxsecure-ai-access",
+      "owner": "mehdighz1982",
+      "purpose": "Mail-first MCP authorization/provider gateway; future calendar/files and crypto agility",
+      "stage": "Architecture and directory scaffolding; no working gateway demonstrated",
+      "origin": null,
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "docs/tooling-and-security-refresh",
+          "sha": "35c2b08e18a1dbd939fdb902177cc342e4317bb0",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "01742aa75ddd4d1578f8ad4603ce8f3425f727f3",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982; repository assigns Codex primary implementation, Cursor secondary, Replit prototypes",
+      "attribution_note": "Declared roles differ from proven commit authorship",
+      "commits_reviewed": 15,
+      "history_complete": true,
+      "last_commit": "2026-10-02T13:31:12Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "signalhire-career-intelligence",
+      "url": "https://github.com/mehdighz1982/signalhire-career-intelligence",
+      "owner": "mehdighz1982",
+      "purpose": "Private cybersecurity job intelligence and application pipeline dashboard",
+      "stage": "Frontend demonstration with seed data; worker is scaffold, live ingestion absent",
+      "origin": null,
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "482fb3493e6b6cb657bca618186d5a87bc9ac397",
+          "protected": false
+        }
+      ],
+      "contributors": "Mehdi Zadeh; five commits; related Codex cloud chat Build a Permanent Job Search Agent",
+      "attribution_note": "Codex work supported by chat context; commits alone do not identify agent",
+      "commits_reviewed": 5,
+      "history_complete": true,
+      "last_commit": "2026-10-07T00:25:21Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Implement real ingestion and persistence after selecting providers"
+    },
+    {
+      "name": "personal-hub",
+      "url": "https://github.com/mehdighz1982/personal-hub",
+      "owner": "mehdighz1982",
+      "purpose": "Unified private mail/calendar product with persistent backend and ChatGPT/MCP client",
+      "stage": "Phase 0 product/architecture/governance only",
+      "origin": "Multi-Platform Emails and Calendar  Management Solution for ChatGPT",
+      "visibility": "private",
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "default_branch": "main",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "087516d2655dc0e6bb49e305d34aa0d2381fcfb5",
+          "protected": false
+        }
+      ],
+      "contributors": "mehdighz1982; 30 commits; instructions assign Work planning and Codex implementation",
+      "attribution_note": "Read WORK_INSTRUCTIONS.md and CODEX_AGENTS.md; production implementation awaits approval",
+      "commits_reviewed": 30,
+      "history_complete": true,
+      "last_commit": "2026-10-07T20:48:32Z",
+      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
+      "next_action": "Confirm active/training/reference status"
+    },
+    {
+      "name": "development-management",
+      "url": "https://github.com/mehdighz1982/development-management",
+      "owner": "mehdighz1982",
+      "purpose": "Permanent portfolio registry, cloud instructions and recovery archive",
+      "stage": "Created during this audit",
+      "visibility": "private",
+      "default_branch": "main",
+      "contributors": "mehdighz1982 account; assisted by Codex",
+      "cloud_status": "Not yet proven added to existing 17-repository unpublished cloud draft"
+    }
+  ],
+  "replit_apps": [
+    {
+      "replId": "688986b3-c7bb-499e-a8fa-1b833d747985",
+      "title": "Career Compass",
+      "replUrl": "https://replit.com/@mehdighz1982/Career-Compass",
+      "timeUpdated": "2026-10-12T20:01:20.362Z"
+    },
+    {
+      "replId": "713b8573-8800-4102-b1fb-d626b72a25f9",
+      "title": "ExoticWhisperedPython",
+      "replUrl": "https://replit.com/@mehdighz1982/ExoticWhisperedPython",
+      "timeUpdated": "2026-09-19T18:53:40.122Z"
+    }
+  ],
+  "recovery": {
+    "JobCompass": "Verified Git bundle and exact tracked working files preserved in recovery/JobCompass",
+    "vulntest": "Verified Git bundle and modified working JSON preserved in recovery/vulntest",
+    "OneDrive": "Incomplete; filesystem timed out"
+  }
+}

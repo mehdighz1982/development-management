@@ -1,0 +1,32 @@
+[
+  {
+    "path": "audit-2026-10-12/recovery/JobCompass/history.bundle",
+    "sha256": "5356475f4e665a578132fb1b489ea33b948d238a0ac47e6c1bdf22ab8cdf8ec6",
+    "bytes": 2197
+  },
+  {
+    "path": "audit-2026-10-12/recovery/JobCompass/working-tree/README.md",
+    "sha256": "009ba327771a21ba6ddf5f425b25283377b49171fdd69fc22aae75b5efcd70db",
+    "bytes": 37
+  },
+  {
+    "path": "audit-2026-10-12/recovery/JobCompass/working-tree/.gitignore",
+    "sha256": "e5ded23a06db48b6ac7629b2ea8a6dded7911f08b9633e0c15c18a0fc8bfe9d0",
+    "bytes": 3730
+  },
+  {
+    "path": "audit-2026-10-12/recovery/JobCompass/working-tree/.gitattributes",
+    "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+    "bytes": 66
+  },
+  {
+    "path": "audit-2026-10-12/recovery/vulntest/history.bundle",
+    "sha256": "a8e80541abc51187588db709514427e3fdb96c5a723ad2e21dd934b901164986",
+    "bytes": 941
+  },
+  {
+    "path": "audit-2026-10-12/recovery/vulntest/working-tree/ioc_list.db",
+    "sha256": "8579aa75734776f355f49cda755cf14e295a9e49912591df4edbd59089f82f21",
+    "bytes": 3113
+  }
+]
