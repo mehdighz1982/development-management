@@ -1,6 +1,10 @@
 # Cloud development workflow
 
-## Current blocker
+## Latest cloud verification
+
+All 18 checkouts and Git access are verified, and the existing environment draft includes all 18 with exact local HEADs. Installation/start instructions and private sharing were preserved. Publication, a fresh-cloud-task test, and GitHub issue updates remain pending. Read [the direct cloud evidence](reports/2026-10-12-cloud-repository-verification.md).
+
+## Initial audit blocker
 
 On October 12, 2026, Settings > Codex Cloud showed **primarytraining**, **Private**, **Unpublished**, with **17 repositories**. Continue setup returned “Couldn’t start editing environment.” The new development-management repository was created afterward and has not been proven added to that draft. Account-wide Codex and ChatGPT custom instructions now contain the cloud-default preference and registry reference. The actual execution selector and existing scheduler routing were not migrated.
 

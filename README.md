@@ -9,7 +9,7 @@ Private registry for **mehdighz1982**'s repositories and development environment
 - [Agent instructions](AGENTS.md)
 - [Local recovery archive](recovery/README.md)
 
-GitHub is the durable source of truth. Use the user's published Codex cloud environment for project execution by default; select the local machine only when explicitly requested. The existing primarytraining environment is currently **unpublished** and contains the original 17 repositories. Include this management repository and publish before treating the cloud migration as complete.
+GitHub is the durable source of truth. Use the user's published Codex cloud environment for project execution by default; select the local machine only when explicitly requested. The existing primarytraining environment now has a **saved 18-repository draft** and all 18 checkouts are verified in its cloud machine. Publication and fresh-task restoration are still unverified. See [cloud verification evidence](reports/2026-10-12-cloud-repository-verification.md).
 
 This registry records observed state and provenance. It does not turn demo applications into operational services, assign agents permanent ownership, or prove a branch is synchronized without comparing commits.
 

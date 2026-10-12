@@ -4,10 +4,13 @@
   "scope": "17 repositories before creation of development-management; 18 afterward",
   "cloud": {
     "name": "primarytraining",
-    "state": "unpublished",
-    "repositories_in_draft": 17,
-    "continue_setup_error": "Couldn’t start editing environment",
-    "live_filesystem_verified": false
+    "state": "draft prepared; publication unverified",
+    "repositories_in_draft": 18,
+    "continue_setup_error": "Couldn\u2019t start editing environment",
+    "live_filesystem_verified": true,
+    "verification_report": "reports/2026-10-12-cloud-repository-verification.md",
+    "privacy": "unchanged; Private/Only me per prior web audit",
+    "fresh_cloud_task_verified": false
   },
   "repositories": [
     {
@@ -38,8 +41,22 @@
       "commits_reviewed": 5,
       "history_complete": true,
       "last_commit": "2020-08-22T13:45:50Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/primarytraining",
+        "branch": "work",
+        "head": "122935681b29e03bd68301b7e7e1513b3976041c",
+        "remote": "https://github.com/mehdighz1982/primarytraining.git",
+        "remote_branches": {
+          "master": "122935681b29e03bd68301b7e7e1513b3976041c"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "master"
+        ]
+      }
     },
     {
       "name": "Jenkins-Training",
@@ -69,8 +86,22 @@
       "commits_reviewed": 26,
       "history_complete": true,
       "last_commit": "2020-09-03T17:05:03Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/Jenkins-Training",
+        "branch": "work",
+        "head": "74f295333e3a449366ac99157a94128a339c8200",
+        "remote": "https://github.com/mehdighz1982/Jenkins-Training.git",
+        "remote_branches": {
+          "master": "74f295333e3a449366ac99157a94128a339c8200"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "master"
+        ]
+      }
     },
     {
       "name": "addressbook",
@@ -115,8 +146,25 @@
       "commits_reviewed": 100,
       "history_complete": false,
       "last_commit": "2020-08-29T14:46:06Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork",
+      "cloud_verification": {
+        "path": "/workspace/addressbook",
+        "branch": "work",
+        "head": "45a4e66ce134c7d441ac30459e336df2d202478b",
+        "remote": "https://github.com/mehdighz1982/addressbook.git",
+        "remote_branches": {
+          "7.7": "746759774adf29221b82e15ac3ddd85f572da8c7",
+          "java6": "31110cc7b50e7965ee33dbb5142b853eb6a1d784",
+          "master": "45a4e66ce134c7d441ac30459e336df2d202478b",
+          "v7": "6ff52c2035098b76b139719ab383befb2bafb6b1"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "master"
+        ]
+      }
     },
     {
       "name": "NucampFolder",
@@ -146,8 +194,22 @@
       "commits_reviewed": 1,
       "history_complete": true,
       "last_commit": "2021-10-21T04:15:37Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/NucampFolder",
+        "branch": "work",
+        "head": "bb2663272c2ec1bcd455e38b61d3f79405d085bd",
+        "remote": "https://github.com/mehdighz1982/NucampFolder.git",
+        "remote_branches": {
+          "main": "bb2663272c2ec1bcd455e38b61d3f79405d085bd"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "vulntest",
@@ -171,8 +233,18 @@
       "commits_reviewed": 0,
       "history_complete": false,
       "last_commit": null,
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Preserve local history and modified database"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Preserve local history and modified database",
+      "cloud_verification": {
+        "path": "/workspace/vulntest",
+        "branch": "work",
+        "head": null,
+        "remote": "https://github.com/mehdighz1982/vulntest.git",
+        "remote_branches": {},
+        "remote_empty": true,
+        "clean": true,
+        "remote_matching_branches": []
+      }
     },
     {
       "name": "desktop-tutorial",
@@ -202,8 +274,22 @@
       "commits_reviewed": 1,
       "history_complete": true,
       "last_commit": "2025-06-27T21:44:24Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/desktop-tutorial",
+        "branch": "work",
+        "head": "0cb00002ac9d06d1af8e04749402b3bc73189d7c",
+        "remote": "https://github.com/mehdighz1982/desktop-tutorial.git",
+        "remote_branches": {
+          "main": "0cb00002ac9d06d1af8e04749402b3bc73189d7c"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "Career-Compass",
@@ -227,8 +313,18 @@
       "commits_reviewed": 0,
       "history_complete": false,
       "last_commit": null,
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Recover/export Replit code before consolidation"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Recover/export Replit code before consolidation",
+      "cloud_verification": {
+        "path": "/workspace/Career-Compass",
+        "branch": "work",
+        "head": null,
+        "remote": "https://github.com/mehdighz1982/Career-Compass.git",
+        "remote_branches": {},
+        "remote_empty": true,
+        "clean": true,
+        "remote_matching_branches": []
+      }
     },
     {
       "name": "QXSecure-Compass",
@@ -258,8 +354,22 @@
       "commits_reviewed": 52,
       "history_complete": true,
       "last_commit": "2026-05-29T03:49:57Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Document project, recover dev auth/database configuration, repair known typecheck defect"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Document project, recover dev auth/database configuration, repair known typecheck defect",
+      "cloud_verification": {
+        "path": "/workspace/QXSecure-Compass",
+        "branch": "work",
+        "head": "799a14a4758adcab3ad5d623cc78a73049367486",
+        "remote": "https://github.com/mehdighz1982/QXSecure-Compass.git",
+        "remote_branches": {
+          "main": "799a14a4758adcab3ad5d623cc78a73049367486"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "CarrierCompass",
@@ -283,8 +393,18 @@
       "commits_reviewed": 0,
       "history_complete": false,
       "last_commit": null,
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Recover/export Replit code before consolidation"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Recover/export Replit code before consolidation",
+      "cloud_verification": {
+        "path": "/workspace/CarrierCompass",
+        "branch": "work",
+        "head": null,
+        "remote": "https://github.com/mehdighz1982/CarrierCompass.git",
+        "remote_branches": {},
+        "remote_empty": true,
+        "clean": true,
+        "remote_matching_branches": []
+      }
     },
     {
       "name": "watermarks-remover",
@@ -314,8 +434,22 @@
       "commits_reviewed": 100,
       "history_complete": false,
       "last_commit": "2026-08-19T23:21:55Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork",
+      "cloud_verification": {
+        "path": "/workspace/watermarks-remover",
+        "branch": "work",
+        "head": "d5563d2e129166cae737cc6ac604e75f5631c368",
+        "remote": "https://github.com/mehdighz1982/watermarks-remover.git",
+        "remote_branches": {
+          "main": "d5563d2e129166cae737cc6ac604e75f5631c368"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "agentgateway",
@@ -345,8 +479,22 @@
       "commits_reviewed": 100,
       "history_complete": false,
       "last_commit": "2026-08-27T22:43:48Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork",
+      "cloud_verification": {
+        "path": "/workspace/agentgateway",
+        "branch": "work",
+        "head": "5fb188b669df04ded08ee4e8cbb6b2bf9d2f5c20",
+        "remote": "https://github.com/mehdighz1982/agentgateway.git",
+        "remote_branches": {
+          "main": "5fb188b669df04ded08ee4e8cbb6b2bf9d2f5c20"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "SEC545",
@@ -376,8 +524,22 @@
       "commits_reviewed": 1,
       "history_complete": true,
       "last_commit": "2026-09-04T16:55:10Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/SEC545",
+        "branch": "work",
+        "head": "d48084d2b4204b1051da19fa75a3571080963768",
+        "remote": "https://github.com/mehdighz1982/SEC545.git",
+        "remote_branches": {
+          "main": "d48084d2b4204b1051da19fa75a3571080963768"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "be-terse",
@@ -407,8 +569,22 @@
       "commits_reviewed": 1,
       "history_complete": true,
       "last_commit": "2026-08-19T03:58:01Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork",
+      "cloud_verification": {
+        "path": "/workspace/be-terse",
+        "branch": "work",
+        "head": "43373da138b5daf22dd0130d3ee722e299d651aa",
+        "remote": "https://github.com/mehdighz1982/be-terse.git",
+        "remote_branches": {
+          "master": "43373da138b5daf22dd0130d3ee722e299d651aa"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "master"
+        ]
+      }
     },
     {
       "name": "persian-writing",
@@ -438,8 +614,22 @@
       "commits_reviewed": 8,
       "history_complete": true,
       "last_commit": "2026-09-09T12:28:02Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Keep upstream identity; decide reference-only versus active fork"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Keep upstream identity; decide reference-only versus active fork",
+      "cloud_verification": {
+        "path": "/workspace/persian-writing",
+        "branch": "work",
+        "head": "118c2167f30cafe18df13c0ba85f98f50dad1894",
+        "remote": "https://github.com/mehdighz1982/persian-writing.git",
+        "remote_branches": {
+          "main": "118c2167f30cafe18df13c0ba85f98f50dad1894"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "qxsecure-ai-access",
@@ -474,8 +664,23 @@
       "commits_reviewed": 15,
       "history_complete": true,
       "last_commit": "2026-10-02T13:31:12Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/qxsecure-ai-access",
+        "branch": "work",
+        "head": "01742aa75ddd4d1578f8ad4603ce8f3425f727f3",
+        "remote": "https://github.com/mehdighz1982/qxsecure-ai-access.git",
+        "remote_branches": {
+          "docs/tooling-and-security-refresh": "35c2b08e18a1dbd939fdb902177cc342e4317bb0",
+          "main": "01742aa75ddd4d1578f8ad4603ce8f3425f727f3"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "signalhire-career-intelligence",
@@ -505,8 +710,22 @@
       "commits_reviewed": 5,
       "history_complete": true,
       "last_commit": "2026-10-07T00:25:21Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Implement real ingestion and persistence after selecting providers"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Implement real ingestion and persistence after selecting providers",
+      "cloud_verification": {
+        "path": "/workspace/signalhire-career-intelligence",
+        "branch": "work",
+        "head": "482fb3493e6b6cb657bca618186d5a87bc9ac397",
+        "remote": "https://github.com/mehdighz1982/signalhire-career-intelligence.git",
+        "remote_branches": {
+          "main": "482fb3493e6b6cb657bca618186d5a87bc9ac397"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "personal-hub",
@@ -536,8 +755,22 @@
       "commits_reviewed": 30,
       "history_complete": true,
       "last_commit": "2026-10-07T20:48:32Z",
-      "cloud_status": "Included in existing 17-repository environment draft; environment unpublished",
-      "next_action": "Confirm active/training/reference status"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "next_action": "Confirm active/training/reference status",
+      "cloud_verification": {
+        "path": "/workspace/personal-hub",
+        "branch": "work",
+        "head": "087516d2655dc0e6bb49e305d34aa0d2381fcfb5",
+        "remote": "https://github.com/mehdighz1982/personal-hub.git",
+        "remote_branches": {
+          "main": "087516d2655dc0e6bb49e305d34aa0d2381fcfb5"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     },
     {
       "name": "development-management",
@@ -548,7 +781,21 @@
       "visibility": "private",
       "default_branch": "main",
       "contributors": "mehdighz1982 account; assisted by Codex",
-      "cloud_status": "Not yet proven added to existing 17-repository unpublished cloud draft"
+      "cloud_status": "Verified accessible; included in saved 18-repository draft; publication pending verification",
+      "cloud_verification": {
+        "path": "/workspace/development-management",
+        "branch": "codex/cloud-repository-verification",
+        "head": "bf4773be490599da113742857046f7056d49dcec",
+        "remote": "https://github.com/mehdighz1982/development-management.git",
+        "remote_branches": {
+          "main": "bf4773be490599da113742857046f7056d49dcec"
+        },
+        "remote_empty": false,
+        "clean": true,
+        "remote_matching_branches": [
+          "main"
+        ]
+      }
     }
   ],
   "replit_apps": [
