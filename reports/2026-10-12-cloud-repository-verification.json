@@ -769,9 +769,10 @@
   "fresh_task_verified": false,
   "saved_selection_count": 18,
   "configuration_persistence": "confirmed saved draft; not published",
-  "issue_1": "Read: open; progress comment to be posted, no close authorized until publication/fresh task.",
+  "issue_1": "Progress comment posted and verified; issue remains open pending publication and fresh-cloud-task verification.",
   "editor_diagnosis": "Runtime reports running/connected and failure=null. Draft read/write tools succeed. The web Continue setup failure could not be reproduced or resolved through exposed tools; no editor-session repair/publish tool is exposed.",
   "authenticated_login": "mehdighz1982",
   "github_api_history": "Initial API requests were Forbidden; subsequent proxy/API checks succeeded. Full owned-repository list verified.",
-  "github_api_repository_count": 18
+  "github_api_repository_count": 18,
+  "issue_1_comment_url": "https://github.com/mehdighz1982/development-management/issues/1#issuecomment-6132485481"
 }

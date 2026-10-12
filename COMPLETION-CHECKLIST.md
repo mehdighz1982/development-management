@@ -4,7 +4,7 @@ Status checked: October 12, 2026. Keep this environment private (Privacy > Who c
 
 ## 1. Make all 18 GitHub repositories available in Codex Cloud — issue #1
 
-Cloud-side update: all 18 checkouts and Git remote refs are verified, and the saved draft includes all 18 exact checkout paths/HEADs. See [verification evidence](reports/2026-10-12-cloud-repository-verification.md). Publication, privacy reconfirmation in the UI, a fresh cloud task, and the issue update are still pending. The original instructions below describe the full process.
+Cloud-side update: all 18 checkouts and Git remote refs are verified, and the saved draft includes all 18 exact checkout paths/HEADs. See [verification evidence](reports/2026-10-12-cloud-repository-verification.md). The issue progress comment is posted; issue #1 remains open. Publication, privacy reconfirmation in the UI, and a fresh cloud task are still pending. The original instructions below describe the full process.
 
 1. Open [Codex Cloud settings](https://chatgpt.com/settings/codex-cloud).
 2. Find primarytraining. The live page currently shows Unpublished, Private, and 17 repositories.

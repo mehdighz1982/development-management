@@ -25,7 +25,7 @@ QXSecure DB/Clerk configuration and its existing jobs.tsx:380 typecheck defect r
 - Sharing settings were left unchanged. Prior web audit reported Private / Only me. Current tools cannot read or modify that field, so this session cannot independently reconfirm it.
 - Runtime reports running, connected, failure=null. Supported draft reads/writes work despite the reported web error “Couldn’t start editing environment.” No editor repair or publication tool is exposed. The specific web error's root cause remains unknown; no internal app database was edited.
 - Initial GitHub API requests returned Forbidden; api.github.com was added to the existing draft allowlist alongside maven.vaadin.com. Subsequent proxy/API requests succeeded. The connected login is mehdighz1982; the complete owned-repository list contains exactly these 18, all with pull permission. development-management is directly verified private. Runtime policy state is not inferred from draft saving. Native Git read/write access to the management evidence branch is verified.
-- Issue #1 was read and is open. Its progress comment is retained in reports/issue-1-cloud-update.md for posting through the now-working API. It must not be closed until publication plus fresh-task verification.
+- [Issue #1 progress comment](https://github.com/mehdighz1982/development-management/issues/1#issuecomment-6132485481) was posted and verified through the API. The issue remains open until publication plus fresh-task verification.
 
 ## Remaining product steps
 
