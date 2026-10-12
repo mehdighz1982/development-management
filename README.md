@@ -4,6 +4,7 @@ Private registry for **mehdighz1982**'s repositories and development environment
 
 - [Portfolio audit — October 12, 2026](reports/2026-10-12.md)
 - [Machine-readable repository registry](repositories.json)
+- [Step-by-step completion checklist](COMPLETION-CHECKLIST.md)
 - [Cloud operating instructions](CLOUD-WORKFLOW.md)
 - [Agent instructions](AGENTS.md)
 - [Local recovery archive](recovery/README.md)
