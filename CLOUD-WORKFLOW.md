@@ -2,7 +2,7 @@
 
 ## Current blocker
 
-On October 12, 2026, Settings > Codex Cloud showed **primarytraining**, **Private**, **Unpublished**, with **17 repositories**. Continue setup returned “Couldn’t start editing environment.” The new development-management repository was created afterward and has not been proven added to that draft. No account-wide default execution setting or scheduler migration was verified.
+On October 12, 2026, Settings > Codex Cloud showed **primarytraining**, **Private**, **Unpublished**, with **17 repositories**. Continue setup returned “Couldn’t start editing environment.” The new development-management repository was created afterward and has not been proven added to that draft. Account-wide Codex and ChatGPT custom instructions now contain the cloud-default preference and registry reference. The actual execution selector and existing scheduler routing were not migrated.
 
 ## Complete the existing setup
 
