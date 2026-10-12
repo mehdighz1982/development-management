@@ -1,14 +1,14 @@
 {
   "verified_at_utc": "2026-10-12T20:52:52.347408+00:00",
   "account_requested": "mehdighz1982",
-  "authenticated_account_api_verified": false,
-  "github_api_blocker": "api.github.com is not in the running custom allowlist; API calls returned Forbidden",
+  "authenticated_account_api_verified": true,
+  "github_api_blocker": null,
   "repositories": [
     {
       "name": "primarytraining",
       "path": "/workspace/primarytraining",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/primarytraining.git",
       "host": "github.com",
       "identity": "mehdighz1982/primarytraining",
@@ -31,13 +31,26 @@
         "master"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "master",
+        "full_name": "mehdighz1982/primarytraining",
+        "name": "primarytraining",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "Jenkins-Training",
       "path": "/workspace/Jenkins-Training",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/Jenkins-Training.git",
       "host": "github.com",
       "identity": "mehdighz1982/Jenkins-Training",
@@ -60,13 +73,26 @@
         "master"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "master",
+        "full_name": "mehdighz1982/Jenkins-Training",
+        "name": "Jenkins-Training",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "addressbook",
       "path": "/workspace/addressbook",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/addressbook.git",
       "host": "github.com",
       "identity": "mehdighz1982/addressbook",
@@ -92,13 +118,26 @@
         "master"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "master",
+        "full_name": "mehdighz1982/addressbook",
+        "name": "addressbook",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "NucampFolder",
       "path": "/workspace/NucampFolder",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/NucampFolder.git",
       "host": "github.com",
       "identity": "mehdighz1982/NucampFolder",
@@ -121,13 +160,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/NucampFolder",
+        "name": "NucampFolder",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "vulntest",
       "path": "/workspace/vulntest",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/vulntest.git",
       "host": "github.com",
       "identity": "mehdighz1982/vulntest",
@@ -147,13 +199,26 @@
       "clean": true,
       "remote_matching_branches": [],
       "fetch_outcome": "expected: empty repository has no remote HEAD to fetch",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/vulntest",
+        "name": "vulntest",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "desktop-tutorial",
       "path": "/workspace/desktop-tutorial",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/desktop-tutorial.git",
       "host": "github.com",
       "identity": "mehdighz1982/desktop-tutorial",
@@ -176,13 +241,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/desktop-tutorial",
+        "name": "desktop-tutorial",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "Career-Compass",
       "path": "/workspace/Career-Compass",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/Career-Compass.git",
       "host": "github.com",
       "identity": "mehdighz1982/Career-Compass",
@@ -202,13 +280,26 @@
       "clean": true,
       "remote_matching_branches": [],
       "fetch_outcome": "expected: empty repository has no remote HEAD to fetch",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/Career-Compass",
+        "name": "Career-Compass",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "QXSecure-Compass",
       "path": "/workspace/QXSecure-Compass",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/QXSecure-Compass.git",
       "host": "github.com",
       "identity": "mehdighz1982/QXSecure-Compass",
@@ -231,13 +322,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/QXSecure-Compass",
+        "name": "QXSecure-Compass",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "CarrierCompass",
       "path": "/workspace/CarrierCompass",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/CarrierCompass.git",
       "host": "github.com",
       "identity": "mehdighz1982/CarrierCompass",
@@ -257,13 +361,26 @@
       "clean": true,
       "remote_matching_branches": [],
       "fetch_outcome": "expected: empty repository has no remote HEAD to fetch",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/CarrierCompass",
+        "name": "CarrierCompass",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "watermarks-remover",
       "path": "/workspace/watermarks-remover",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/watermarks-remover.git",
       "host": "github.com",
       "identity": "mehdighz1982/watermarks-remover",
@@ -286,13 +403,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/watermarks-remover",
+        "name": "watermarks-remover",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "agentgateway",
       "path": "/workspace/agentgateway",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/agentgateway.git",
       "host": "github.com",
       "identity": "mehdighz1982/agentgateway",
@@ -315,13 +445,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/agentgateway",
+        "name": "agentgateway",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "SEC545",
       "path": "/workspace/SEC545",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/SEC545.git",
       "host": "github.com",
       "identity": "mehdighz1982/SEC545",
@@ -344,13 +487,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/SEC545",
+        "name": "SEC545",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "be-terse",
       "path": "/workspace/be-terse",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/be-terse.git",
       "host": "github.com",
       "identity": "mehdighz1982/be-terse",
@@ -373,13 +529,26 @@
         "master"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "master",
+        "full_name": "mehdighz1982/be-terse",
+        "name": "be-terse",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "persian-writing",
       "path": "/workspace/persian-writing",
       "registry_visibility": "public",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/persian-writing.git",
       "host": "github.com",
       "identity": "mehdighz1982/persian-writing",
@@ -402,13 +571,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/persian-writing",
+        "name": "persian-writing",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": false
+      }
     },
     {
       "name": "qxsecure-ai-access",
       "path": "/workspace/qxsecure-ai-access",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/qxsecure-ai-access.git",
       "host": "github.com",
       "identity": "mehdighz1982/qxsecure-ai-access",
@@ -432,13 +614,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/qxsecure-ai-access",
+        "name": "qxsecure-ai-access",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "signalhire-career-intelligence",
       "path": "/workspace/signalhire-career-intelligence",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/signalhire-career-intelligence.git",
       "host": "github.com",
       "identity": "mehdighz1982/signalhire-career-intelligence",
@@ -461,13 +656,26 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/signalhire-career-intelligence",
+        "name": "signalhire-career-intelligence",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "personal-hub",
       "path": "/workspace/personal-hub",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/personal-hub.git",
       "host": "github.com",
       "identity": "mehdighz1982/personal-hub",
@@ -490,24 +698,38 @@
         "main"
       ],
       "fetch_outcome": "passed",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/personal-hub",
+        "name": "personal-hub",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     },
     {
       "name": "development-management",
       "path": "/workspace/development-management",
       "registry_visibility": "private",
-      "visibility_evidence": "prior audit registry; API currently blocked",
+      "visibility_evidence": "direct GitHub API",
       "remote": "https://github.com/mehdighz1982/development-management.git",
       "host": "github.com",
       "identity": "mehdighz1982/development-management",
       "mount_path": "development-management",
       "status_before": "",
       "branch": "codex/cloud-repository-verification",
-      "head": "bf4773be490599da113742857046f7056d49dcec",
+      "head": "3ad00b5cac2669d75814c11a17e165e78bd95013",
       "unborn": false,
       "remote_read_ok": true,
       "remote_branches": {
-        "main": "bf4773be490599da113742857046f7056d49dcec"
+        "main": "bf4773be490599da113742857046f7056d49dcec",
+        "codex/cloud-repository-verification": "3ad00b5cac2669d75814c11a17e165e78bd95013"
       },
       "remote_empty": false,
       "fetch_ok": true,
@@ -515,14 +737,27 @@
       "status_after": "",
       "work_preserved": true,
       "clean": true,
-      "ahead_behind": "0\t1",
+      "ahead_behind": "0\t0",
       "remote_matching_branches": [
-        "main"
+        "codex/cloud-repository-verification"
       ],
       "fetch_outcome": "passed",
       "head_before_safe_fast_forward": "0b75f23b5ada",
       "preservation_note": "Clean main fast-forwarded to origin/main; existing history preserved, then named evidence branch created.",
-      "gitlink_paths": []
+      "gitlink_paths": [],
+      "github_api_metadata": {
+        "default_branch": "main",
+        "full_name": "mehdighz1982/development-management",
+        "name": "development-management",
+        "permissions": {
+          "admin": true,
+          "maintain": true,
+          "pull": true,
+          "push": true,
+          "triage": true
+        },
+        "private": true
+      }
     }
   ],
   "project_count": 18,
@@ -534,6 +769,9 @@
   "fresh_task_verified": false,
   "saved_selection_count": 18,
   "configuration_persistence": "confirmed saved draft; not published",
-  "issue_1": "API read/update blocked; no close attempted",
-  "editor_diagnosis": "Runtime reports running/connected and failure=null. Draft read/write tools succeed. The web Continue setup failure could not be reproduced or resolved through exposed tools; no editor-session repair/publish tool is exposed."
+  "issue_1": "Read: open; progress comment to be posted, no close authorized until publication/fresh task.",
+  "editor_diagnosis": "Runtime reports running/connected and failure=null. Draft read/write tools succeed. The web Continue setup failure could not be reproduced or resolved through exposed tools; no editor-session repair/publish tool is exposed.",
+  "authenticated_login": "mehdighz1982",
+  "github_api_history": "Initial API requests were Forbidden; subsequent proxy/API checks succeeded. Full owned-repository list verified.",
+  "github_api_repository_count": 18
 }

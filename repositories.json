@@ -10,7 +10,9 @@
     "live_filesystem_verified": true,
     "verification_report": "reports/2026-10-12-cloud-repository-verification.md",
     "privacy": "unchanged; Private/Only me per prior web audit",
-    "fresh_cloud_task_verified": false
+    "fresh_cloud_task_verified": false,
+    "connected_account_verified": "mehdighz1982",
+    "github_api_access": "verified"
   },
   "repositories": [
     {
@@ -24,9 +26,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "master",
       "branches": [
@@ -55,7 +57,8 @@
         "clean": true,
         "remote_matching_branches": [
           "master"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -69,9 +72,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "master",
       "branches": [
@@ -100,7 +103,8 @@
         "clean": true,
         "remote_matching_branches": [
           "master"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -114,9 +118,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "master",
       "branches": [
@@ -163,7 +167,8 @@
         "clean": true,
         "remote_matching_branches": [
           "master"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -177,9 +182,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -208,7 +213,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -222,9 +228,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [],
@@ -243,7 +249,8 @@
         "remote_branches": {},
         "remote_empty": true,
         "clean": true,
-        "remote_matching_branches": []
+        "remote_matching_branches": [],
+        "api_verified": true
       }
     },
     {
@@ -257,9 +264,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -288,7 +295,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -302,9 +310,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [],
@@ -323,7 +331,8 @@
         "remote_branches": {},
         "remote_empty": true,
         "clean": true,
-        "remote_matching_branches": []
+        "remote_matching_branches": [],
+        "api_verified": true
       }
     },
     {
@@ -337,9 +346,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -368,7 +377,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -382,9 +392,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [],
@@ -403,7 +413,8 @@
         "remote_branches": {},
         "remote_empty": true,
         "clean": true,
-        "remote_matching_branches": []
+        "remote_matching_branches": [],
+        "api_verified": true
       }
     },
     {
@@ -417,9 +428,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -448,7 +459,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -462,9 +474,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -493,7 +505,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -507,9 +520,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -538,7 +551,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -552,9 +566,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "master",
       "branches": [
@@ -583,7 +597,8 @@
         "clean": true,
         "remote_matching_branches": [
           "master"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -597,9 +612,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -628,7 +643,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -642,9 +658,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -679,7 +695,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -693,9 +710,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -724,7 +741,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -738,9 +756,9 @@
       "permissions": {
         "admin": true,
         "maintain": true,
+        "pull": true,
         "push": true,
-        "triage": true,
-        "pull": true
+        "triage": true
       },
       "default_branch": "main",
       "branches": [
@@ -769,7 +787,8 @@
         "clean": true,
         "remote_matching_branches": [
           "main"
-        ]
+        ],
+        "api_verified": true
       }
     },
     {
@@ -785,16 +804,25 @@
       "cloud_verification": {
         "path": "/workspace/development-management",
         "branch": "codex/cloud-repository-verification",
-        "head": "bf4773be490599da113742857046f7056d49dcec",
+        "head": "3ad00b5cac2669d75814c11a17e165e78bd95013",
         "remote": "https://github.com/mehdighz1982/development-management.git",
         "remote_branches": {
-          "main": "bf4773be490599da113742857046f7056d49dcec"
+          "main": "bf4773be490599da113742857046f7056d49dcec",
+          "codex/cloud-repository-verification": "3ad00b5cac2669d75814c11a17e165e78bd95013"
         },
         "remote_empty": false,
         "clean": true,
         "remote_matching_branches": [
-          "main"
-        ]
+          "codex/cloud-repository-verification"
+        ],
+        "api_verified": true
+      },
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "pull": true,
+        "push": true,
+        "triage": true
       }
     }
   ],

@@ -1,6 +1,6 @@
 # Cloud repository verification — October 12, 2026
 
-Requester: mehdighz1982. Assisted by: Codex (GPT-6 family). Scope: existing primarytraining cloud environment, issue #1. Evidence below was collected directly in the managed cloud machine through Git; repository visibility and connected account identity from the prior registry remain prior-audit evidence because GitHub API access is blocked.
+Requester: mehdighz1982. Assisted by: Codex (GPT-6 family). Scope: existing primarytraining cloud environment, issue #1. Evidence below was collected directly in the managed cloud machine through Git; the connected account is directly verified as mehdighz1982 through the GitHub API, and all 18 owned repositories and their visibility/pull permissions are independently verified.
 
 ## Directly verified
 
@@ -24,8 +24,8 @@ QXSecure DB/Clerk configuration and its existing jobs.tsx:380 typecheck defect r
 - Draft persistence is confirmed; publication and fresh-cloud-task restoration are NOT verified.
 - Sharing settings were left unchanged. Prior web audit reported Private / Only me. Current tools cannot read or modify that field, so this session cannot independently reconfirm it.
 - Runtime reports running, connected, failure=null. Supported draft reads/writes work despite the reported web error “Couldn’t start editing environment.” No editor repair or publication tool is exposed. The specific web error's root cause remains unknown; no internal app database was edited.
-- GitHub API requests returned Forbidden; api.github.com was added to the existing draft allowlist alongside maven.vaadin.com. Saving this does not apply the running network policy. Connected user API identity, repository privacy via API, issue #1 body/state, and issue updates are therefore unverified. Native Git access to all 18 scoped repositories works.
-- Issue #1 was not closed or updated. A proposed accurate comment is retained in reports/issue-1-cloud-update.md for submission after API access applies.
+- Initial GitHub API requests returned Forbidden; api.github.com was added to the existing draft allowlist alongside maven.vaadin.com. Subsequent proxy/API requests succeeded. The connected login is mehdighz1982; the complete owned-repository list contains exactly these 18, all with pull permission. development-management is directly verified private. Runtime policy state is not inferred from draft saving. Native Git read/write access to the management evidence branch is verified.
+- Issue #1 was read and is open. Its progress comment is retained in reports/issue-1-cloud-update.md for posting through the now-working API. It must not be closed until publication plus fresh-task verification.
 
 ## Remaining product steps
 
@@ -54,4 +54,6 @@ After publication, create a fresh task with Work in > Cloud and select primarytr
 | qxsecure-ai-access | work | 01742aa75ddd | docs/tooling-and-security-refresh, main | clean |
 | signalhire-career-intelligence | work | 482fb3493e6b | main | clean |
 | personal-hub | work | 087516d2655d | main | clean |
-| development-management | codex/cloud-repository-verification | bf4773be4905 | main | clean |
+| development-management | codex/cloud-repository-verification | 3ad00b5cac26 | main, codex/cloud-repository-verification | clean before evidence update |
+
+Evidence is recorded on a named branch; management HEAD observations precede the documentation commit itself. The final saved environment selection pins the resulting pushed evidence commit.
